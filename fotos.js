@@ -187,7 +187,7 @@ var FOTOS={
 "v": "v12",
 "c": "Shenzhen",
 "x": "Um humanoide G1 da Unitree, fotografado em Inglaterra",
-"p": "50% 36%"
+"p": "50% 68%"
 },
 "bund": {
 "u": "1/1e/Pudong_CBD_viewed_from_the_North_Bund_in_Shanghai.jpg",
