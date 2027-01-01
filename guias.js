@@ -6,7 +6,9 @@ var DESTINOS=[
  {id:'val-disere',nome:'Val d’Isère',nativo:'Alpes franceses',cor:'#1d4fb8',cor2:'#ffb3c7',quando:'Março, cerca de 5 dias',capa:'valdisere'},
  {id:'argentina',nome:'Argentina',nativo:'Patagónia',cor:'#5b2a86',cor2:'#ff9d5c',quando:'Por decidir',capa:'fitzroy'},
  {id:'australia',nome:'Austrália',nativo:'Oceânia',cor:'#b4451a',cor2:'#7fd6e8',quando:'Ideia para outra viagem',capa:''},
- {id:'africa-do-sul',nome:'África do Sul',nativo:'Cidade do Cabo, vinhos e safari',cor:'#1f6b3a',cor2:'#ffb81c',quando:'Ideia para outra viagem',capa:''}
+ {id:'africa-do-sul',nome:'África do Sul',nativo:'Cidade do Cabo, vinhos e safari',cor:'#1f6b3a',cor2:'#ffb81c',quando:'Ideia para outra viagem',capa:''},
+ {id:'nicaragua',nome:'Nicarágua',nativo:'América Central',cor:'#1b5fa8',cor2:'#ffd23f',quando:'Por decidir',capa:''},
+ {id:'costa-rica',nome:'Costa Rica',nativo:'América Central',cor:'#0f6e56',cor2:'#ff8f6b',quando:'Por decidir',capa:''}
 ];
 var GUIAS={china:{
 dados:[
