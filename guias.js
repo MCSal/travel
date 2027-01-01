@@ -4,7 +4,9 @@ var DESTINOS=[
  {id:'china',nome:'China',nativo:'中国',cor:'#c4161c',cor2:'#ffc42e',quando:'Por decidir. Aconselho 14 dias',capa:'muralha'},
  {id:'cabo-verde',nome:'Cabo Verde',nativo:'Ilha do Sal',cor:'#00797a',cor2:'#ffd84d',quando:'Janeiro, 4 dias',capa:'sal'},
  {id:'val-disere',nome:'Val d’Isère',nativo:'Alpes franceses',cor:'#1d4fb8',cor2:'#ffb3c7',quando:'Março, cerca de 5 dias',capa:'valdisere'},
- {id:'argentina',nome:'Argentina',nativo:'Patagónia',cor:'#5b2a86',cor2:'#ff9d5c',quando:'Por decidir',capa:'fitzroy'}
+ {id:'argentina',nome:'Argentina',nativo:'Patagónia',cor:'#5b2a86',cor2:'#ff9d5c',quando:'Por decidir',capa:'fitzroy'},
+ {id:'australia',nome:'Austrália',nativo:'Oceânia',cor:'#b4451a',cor2:'#7fd6e8',quando:'Ideia para outra viagem',capa:''},
+ {id:'africa-do-sul',nome:'África do Sul',nativo:'Cidade do Cabo, vinhos e safari',cor:'#1f6b3a',cor2:'#ffb81c',quando:'Ideia para outra viagem',capa:''}
 ];
 var GUIAS={china:{
 dados:[
